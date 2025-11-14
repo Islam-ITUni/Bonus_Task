@@ -1,0 +1,2 @@
+String searching algorithms are essential in computer science. The Rabin-Karp algorithm uses hashing for efficient pattern matching. It computes hash values and checks for matches in text data.
+algorithm
